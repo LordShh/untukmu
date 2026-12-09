@@ -97,9 +97,9 @@
       render();
     }, 150);
   };
-  const startBg = () => { started = true; held = false; last = "bg"; bg.play().then(render).catch(() => toast("File intro belum ada di assets/music/")); };
+  const startBg = () => { started = true; held = false; last = "bg"; bg.play().then(render).catch(() => toast("File intro belum ada di ")); };
   const load = (i) => { cur = (i + C.songs.length) % C.songs.length; au.src = C.songs[cur].file; $("#seek").value = 0; render(); };
-  const play = () => { held = false; last = "song"; return au.play().then(render).catch(() => { render(); toast("File lagu belum ada di assets/music/"); }); };
+  const play = () => { held = false; last = "song"; return au.play().then(render).catch(() => { render(); toast("File lagu belum ada di "); }); };
   const toggle = () => (au.paused ? play() : au.pause());
   const toggleAll = () => {          // tombol musik melayang: jeda / lanjut semuanya
     if (!au.paused || !bg.paused) { held = true; au.pause(); bg.pause(); render(); return; }
@@ -108,9 +108,9 @@
   };
   bg.onplay = au.onplay = au.onpause = bg.onpause = sync;
   bg.onended = () => { bgDone = true; render(); };
-  bg.onerror = () => toast("File intro belum ada di assets/music/");
+  bg.onerror = () => toast("File intro belum ada di ");
   au.onended = () => { load(cur + 1); play(); };
-  au.onerror = () => toast("File lagu belum ada di assets/music/");
+  au.onerror = () => toast("File lagu belum ada di ");
   au.ontimeupdate = () => { if (au.duration) $("#seek").value = (au.currentTime / au.duration) * 100; $("#cur").textContent = fmt(au.currentTime); };
   au.onloadedmetadata = () => { $("#dur").textContent = fmt(au.duration); };
   $("#seek").oninput = (e) => { if (au.duration) au.currentTime = (e.target.value / 100) * au.duration; };

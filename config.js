@@ -5,37 +5,37 @@ window.CONFIG = {
   birth: { day: 9, month: 12, year: 2011 },   // PIN otomatis = hhbbtt -> 091211
   clue: "hayoo tebak yaa!!",
 
-  gifs: {                                        // ganti URL / file lokal (assets/gifs/xxx.gif) kalau mau
+  gifs: {                                        // ganti URL / file lokal (xxx.gif) kalau mau
     lock:    "https://media.tenor.com/UTmQNO88ls8AAAAi/cat-love.gif",
     welcome: "https://media1.tenor.com/m/IOvQXmpvQNoAAAAC/cute.gif",
     ready:   "https://media.tenor.com/K0Op-0SpsvkAAAAm/dudu-cute.webp",
-    refuse:  "assets/gifs/refuse.gif",
+    refuse:  "refuse.gif",
     intro:   "https://media.tenor.com/wKP-p_HtfOoAAAAi/bubu-dudu.gif",
-    about:   "assets/gifs/about.gif",
+    about:   "about.gif",
     letter:  "https://media.tenor.com/b_rlhykPQ4AAAAAi/love.gif"
   },
 
-  cover: "assets/photos/cover.jpg",             // foto di ikon musik
+  cover: "cover.jpg",             // foto di ikon musik
 
-  photos: [                                      // taruh file di assets/photos/. "tag" = tulisan di bawah foto, {age} = umur otomatis
-{ file: "assets/photos/foto1.jpg", tag: "udah {age} aja nih si an", caption: "hai, an. hari ini umurmu genap 15. saya ga jago sweettalk, jadi saya titip satu kalimat aja selamat ulang tahun, anak kecil." },
-{ file: "assets/photos/foto2.jpg", tag: "princes Anna sudah mendekati kedewasaannya hahaha", caption: "kadang kamu ngerasa dirimu ga cukup. padahal dari jauh pun kelihatan, kamu ini anak yang hangat. hati yang keras sama dirinya sendiri itu biasanya hati yang paling lembut." },
-{ file: "assets/photos/foto3.jpg", tag: "si an, level {age} unlocked", caption: "kamu bisa gambar sampai lupa waktu, dan bikin sakura simulator sampai tiap karakternya terasa hidup. saya cuma lewat, lihat, lalu diam-diam kagum. cuma hati yang hangat yang bisa menghidupkan sesuatu sebegitu rupa." },
-{ file: "assets/photos/foto4.jpg", tag: "ciee ciee traktirannya mana nih", caption: "kamu tumbuh di rumah yang hangat, dengan orang tua dan kakak yang sayang sama kamu. semoga kamu selalu ingat itu, terutama di hari-hari yang terasa berat. kamu ga pernah sendirian, an." },
-{ file: "assets/photos/foto5.jpg", tag: "resmi {age} tahun, selamat remaja ya anna", caption: "tumbuhlah pelan-pelan, seperti bunga yang ga perlu buru-buru mekar. jadi dirimu sendiri, itu udah lebih dari cukup. semoga yang kamu semogakan tersemoga." }
+  photos: [                                      // taruh file di . "tag" = tulisan di bawah foto, {age} = umur otomatis
+{ file: "foto1.jpg", tag: "udah {age} aja nih si an", caption: "hai, an. hari ini umurmu genap 15. saya ga jago sweettalk, jadi saya titip satu kalimat aja selamat ulang tahun, anak kecil." },
+{ file: "foto2.jpg", tag: "princes Anna sudah mendekati kedewasaannya hahaha", caption: "kadang kamu ngerasa dirimu ga cukup. padahal dari jauh pun kelihatan, kamu ini anak yang hangat. hati yang keras sama dirinya sendiri itu biasanya hati yang paling lembut." },
+{ file: "foto3.jpg", tag: "si an, level {age} unlocked", caption: "kamu bisa gambar sampai lupa waktu, dan bikin sakura simulator sampai tiap karakternya terasa hidup. saya cuma lewat, lihat, lalu diam-diam kagum. cuma hati yang hangat yang bisa menghidupkan sesuatu sebegitu rupa." },
+{ file: "foto4.jpg", tag: "ciee ciee traktirannya mana nih", caption: "kamu tumbuh di rumah yang hangat, dengan orang tua dan kakak yang sayang sama kamu. semoga kamu selalu ingat itu, terutama di hari-hari yang terasa berat. kamu ga pernah sendirian, an." },
+{ file: "foto5.jpg", tag: "resmi {age} tahun, selamat remaja ya anna", caption: "tumbuhlah pelan-pelan, seperti bunga yang ga perlu buru-buru mekar. jadi dirimu sendiri, itu udah lebih dari cukup. semoga yang kamu semogakan tersemoga." }
   ],
 
   introSong: {                                   // lagu intro setelah PIN benar; diputar hanya setelah Play ditekan
     title: "Happy Birthday, An",
-    artist: "Untuk An",
-    file: "assets/music/hbd-intro.mp3",
+    artist: "Anna's favorite song",
+    file: "hbd-intro.mp3",
     link: ""
   },
 
   songs: [                                       // tiga lagu utama di step musik terakhir
-    { title: "Love Story", artist: "Indila", file: "assets/music/love-story.mp3", link: "" },
-    { title: "Let the World Burn", artist: "Chris Grey", file: "assets/music/let-the-world-burn.mp3", link: "" },
-    { title: "Call Me Back", artist: "aiRomances", file: "assets/music/call-me-back.mp3", link: "" }
+    { title: "Love Story", artist: "Indila", file: "love-story.mp3", link: "" },
+    { title: "Let the World Burn", artist: "Chris Grey", file: "let-the-world-burn.mp3", link: "" },
+    { title: "Call Me Back", artist: "aiRomances", file: "call-me-back.mp3", link: "" }
   ],
 
   letter: `Untuk Eveliana,
