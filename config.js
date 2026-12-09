@@ -51,15 +51,13 @@ dan ini yang saya lihat.
 
 saya lihat anak yang kalau udah gambar bisa lupa waktu. anak yang duduk di depan kertas atau layar, dan dunia di sekitarnya pelan-pelan hilang. itu bukan bakat biasa, an. itu tanda kalau kamu punya sesuatu yang kamu cintai dengan sungguh-sungguh. banyak orang bahkan seumur hidup ga pernah nemuin hal yang bikin mereka lupa waktu, dan kamu udah punya itu di umur 15.
 
-saya lihat anak yang bikin sakura simulator dengan hati. bukan cuma ngerakit game, tapi sampai tiap karakternya terasa punya nyawa. orang cuma bisa bikin karakter yang hidup kalau dia sendiri punya hati yang hidup. itu bukti kecil, tapi bagi saya itu bukti besar, kalau di dalam dirimu ada dunia yang hangat dan penuh perhatian.
+saya lihat anak yang bikin drama sakura simulator dengan hati. bukan cuma ngerakit alur, tapi sampai tiap char terasa punya nyawa. orang cuma bisa bikin char yang hidup kalau dia sendiri punya hati yang hidup. itu bukti kecil, tapi bagi saya itu bukti besar, kalau di dalam dirimu ada dunia yang hangat dan penuh perhatian.
 
 saya lihat anak yang lucu dan gemesnya ga bisa dipalsuin. kamu mungkin ga sadar, tapi ada orang yang cuma dengan ngobrol sama kamu, harinya jadi sedikit lebih ringan. itu bukan hal yang bisa dipelajari atau dibuat-buat. itu cuma ada di orang-orang tertentu, dan kamu salah satunya. dunia butuh orang kayak kamu, beneran.
 
-kita kenal lewat layar. awalnya kamu cuma adik online, salah satu dari sekian banyak nama yang lewat. tapi pelan-pelan, tanpa saya sadari, kamu jadi teman yang saya syukuri. saya ga ingat persis kapan batas itu bergeser. yang saya tahu, sekarang kalau kamu ga ada kabar, saya mikirin kamu. dan itu cukup buat saya sadar kalau kamu bukan lagi sekadar adik online. kamu orang yang berarti buat saya.
+maaf ya kalau saya kurang bisa dipahami, dan ya begitulah, saya emang gitu, bla bla bla. tapi satu hal yang ga perlu kamu tebak kamu an, anak kecil yang di dewasakan oleh ai wkwk.
 
-maaf ya kalau saya kurang bisa dipahami, dan ya begitulah, saya emang gitu, bla bla bla. tapi satu hal yang ga perlu kamu tebak: kamu penting buat saya.
-
-kalau suatu hari kamu ngerasa sendirian, inget ya: ada orang yang diam-diam bangga sama kamu. di hari kamu lagi sedih, di hari kamu ngerasa ga berguna, di hari gambarmu ga jadi-jadi, di hari kamu ngerasa dunia ga ngerti kamu, orang itu masih di sini. dan dia bangga sama kamu, bahkan di hari kamu sendiri ga bangga sama dirimu.
+kalau suatu hari kamu ngerasa sendirian, inget ya ada orang yang diam-diam bangga sama kamu. di hari kamu lagi sedih, di hari kamu ngerasa ga berguna, di hari gambarmu ga jadi-jadi, di hari kamu ngerasa dunia ga ngerti kamu, orang itu masih di sini. dan dia bangga sama kamu, bahkan di hari kamu sendiri ga bangga sama dirimu.
 
 saya juga mau kamu tahu, kamu ga harus jadi sempurna buat disayang. kamu boleh capek. kamu boleh salah. kamu boleh ga semangat. kamu boleh jadi anak 15 tahun yang masih belajar. kamu ga perlu jadi versi yang "asik" menurut orang lain. jadi dirimu aja, apa adanya, itu udah lebih dari cukup.
 
