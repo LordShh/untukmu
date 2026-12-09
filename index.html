@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Buat An</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></symbol>
+</svg>
+<svg class="sp s1"><use href="#star"/></svg><svg class="sp s2"><use href="#star"/></svg><svg class="sp s3"><use href="#star"/></svg><svg class="sp s4"><use href="#star"/></svg>
+
+<button class="mbtn" id="mbtn" aria-label="Putar atau jeda musik" hidden>
+  <svg viewBox="0 0 24 24" width="20" height="20"><path id="micon" fill="currentColor" d="M8 5v14l11-7z"/></svg>
+</button>
+<div class="toast" id="toast" role="status"></div>
+
+<main id="pages">
+  <section class="page" id="p-lock">
+    <h1>Pintunya digembok, An</h1>
+    <p id="clue"></p>
+    <div class="dots" id="dots"></div>
+    <div class="keypad" id="keypad"></div>
+  </section>
+
+  <section class="page" id="p-welcome">
+    <p class="chip">selamat ulang tahun</p>
+    <div class="big" id="age">15</div>
+    <h1 id="hello"></h1>
+    <p class="say">ada sesuatu kecil yang disiapin khusus buat kamu hari ini.</p>
+    <button class="btn" data-next>buka</button>
+  </section>
+
+  <section class="page" id="p-ready">
+    <h1>Siap buka ini semua?</h1>
+    <p class="say">pelan-pelan aja bacanya ya. ini dibuat bukan buat dibaca cepat hm.</p>
+    <div class="row">
+      <button class="btn" data-next>siap</button>
+      <button class="btn ghost" data-go="refuse">belum</button>
+    </div>
+  </section>
+
+  <section class="page" id="p-refuse">
+    <h1>yh, jangan gitu dong</h1>
+    <p class="say">k-kamu tega?? ini udah disiapin dari lama lho, an. tenang, isinya ga serem kok.</p>
+    <button class="btn" data-go="ready">oke, aku siap</button>
+  </section>
+
+  <section class="page" id="p-intro">
+    <h1>sebelum mulai</h1>
+    <p class="say">saya manggil kamu "an". saya anggap kamu anak kecil ya karena anak kecil haha, saya hanya menyatakan fakta lohya</p>
+    <button class="btn" data-next>lanjut</button>
+  </section>
+
+  <section class="page" id="p-about">
+    <h1>about you, an</h1>
+    <div class="cards">
+      <div class="note"><h3>lucu tanpa usaha</h3><p>kamu ga perlu mikir buat jadi gemes bukan karena kamu kaya badut (ingat di kamus saya. lucu = badut) tapi lucu ini beda dan itu udah bawaan.</p></div>
+      <div class="note alt"><h3>punya dunia sendiri</h3><p>art mu dan drama sakura simulator-mu itu bukti kepalamu penuh hal indah. lebih indah lagi ada gua nya hahahaha</p></div>
+      <div class="note"><h3>cukup, apa adanya</h3><p>sifat yang kamu ragukan itu yang bikin orang betah di dekatmu.jadi ya gausah ragu ragu geh.</p></div>
+    </div>
+    <button class="btn" data-next>lanjut</button>
+  </section>
+
+  <section class="page" id="p-music">
+    <div class="sp-top"><small>Memutar dari playlist</small><b>Untuk An</b></div>
+    <div class="cover" id="disc" data-ph="An"><img id="cover" alt=""></div>
+    <div class="sp-info"><h2 id="np"></h2><p id="npa"></p></div>
+    <div class="bar"><input type="range" id="seek" min="0" max="100" value="0" aria-label="Posisi lagu">
+      <div class="times"><span id="cur">0:00</span><span id="dur">0:00</span></div></div>
+    <div class="ctrl"><button id="prev" aria-label="Sebelumnya"></button><button id="play" aria-label="Putar atau jeda"></button><button id="next" aria-label="Berikutnya"></button></div>
+    <div class="tracks" id="tracks"></div>
+        <a class="small" id="yt" target="_blank" rel="noopener" hidden>buka lagu ini di YouTube</a>
+    <button class="btn" data-next>lanjut</button>
+  </section>
+
+  <section class="page" id="p-letter">
+    <svg class="tiara" viewBox="0 0 120 60" aria-hidden="true"><path d="M10 52 18 16l22 20 20-28 20 28 22-20 8 36z" fill="rgba(255,233,168,.25)" stroke="#ffe9a8" stroke-width="3" stroke-linejoin="round"/><circle cx="18" cy="13" r="4" fill="#ffe9a8"/><circle cx="60" cy="6" r="5" fill="#ff9fd6"/><circle cx="102" cy="13" r="4" fill="#ffe9a8"/><path d="M10 52h100" stroke="#ffe9a8" stroke-width="4" stroke-linecap="round"/></svg>
+    <h1>Untuk Putri Eveliana</h1>
+    <div class="letter" id="letter" tabindex="0" aria-live="polite"></div>
+    <button class="btn" id="again" hidden>kembali ke awal</button>
+  </section>
+</main>
+<svg class="castle" viewBox="0 0 400 120" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 120V84h26V60l10-20 10 20v24h24V52l12-26 12 26v32h28V72h18V42l14-28 14 28v30h18V86h26V62l10-18 10 18v24h28V74h26V120z"/></svg>
+<canvas id="petals"></canvas>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
