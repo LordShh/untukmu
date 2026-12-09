@@ -47,8 +47,6 @@ saya tahu kamu sering ngerasa sifatmu kurang. kamu sering bilang ke diri sendiri
 
 tapi saya mau kamu dengerin ini baik-baik. orang yang sekeras itu ke dirinya sendiri biasanya punya hati yang paling tulus. orang yang takut kurang itu biasanya orang yang paling peduli sama perasaan orang lain. kamu ga kurang, an. kamu ga pernah kurang. kamu cuma belum pernah lihat dirimu lewat mata orang yang sayang sama kamu. kalau kamu bisa lihat lewat mata itu, kamu bakal kaget, karena yang kelihatan itu jauh lebih indah daripada yang kamu kira.
 
-dan ini yang saya lihat.
-
 saya lihat anak yang kalau udah gambar bisa lupa waktu. anak yang duduk di depan kertas atau layar, dan dunia di sekitarnya pelan-pelan hilang. itu bukan bakat biasa, an. itu tanda kalau kamu punya sesuatu yang kamu cintai dengan sungguh-sungguh. banyak orang bahkan seumur hidup ga pernah nemuin hal yang bikin mereka lupa waktu, dan kamu udah punya itu di umur 15.
 
 saya lihat anak yang bikin drama sakura simulator dengan hati. bukan cuma ngerakit alur, tapi sampai tiap char terasa punya nyawa. orang cuma bisa bikin char yang hidup kalau dia sendiri punya hati yang hidup. itu bukti kecil, tapi bagi saya itu bukti besar, kalau di dalam dirimu ada dunia yang hangat dan penuh perhatian.
